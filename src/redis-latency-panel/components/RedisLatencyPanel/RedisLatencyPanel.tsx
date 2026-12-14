@@ -19,6 +19,10 @@ import { PanelOptions, SeriesMap, ValuesForCalculation } from '../../types';
 import { RedisLatencyGraph } from '../RedisLatencyGraph';
 import { RedisLatencyTable } from '../RedisLatencyTable';
 
+const hideZeroLabel = css`
+  margin: 0 0 0 4px;
+`;
+
 /**
  * Properties
  */
@@ -428,13 +432,7 @@ export class RedisLatencyPanel extends PureComponent<Props, State> {
                     <Switch value={options.hideZero} onChange={this.onChangeHideZero} />
                   </div>
                   <div className={layout.item}>
-                    <Label
-                      className={css`
-                        margin: 0 0 0 4px;
-                      `}
-                    >
-                      Hide commands which have only zero values
-                    </Label>
+                    <Label className={hideZeroLabel}>Hide commands which have only zero values</Label>
                   </div>
                 </div>
               </div>
