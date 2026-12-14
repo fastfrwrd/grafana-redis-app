@@ -1,4 +1,3 @@
-import { layout } from '../../../styles/layout';
 import React, { ChangeEvent, createRef, PureComponent, RefObject } from 'react';
 import { lastValueFrom, Observable } from 'rxjs';
 import { css } from '@emotion/css';
@@ -17,6 +16,7 @@ import {
 } from '@grafana/data';
 import { config, getDataSourceSrv, toDataQueryError } from '@grafana/runtime';
 import { Alert, Button, InlineField, Input, RadioButtonGroup, Table } from '@grafana/ui';
+import { layout } from '../../../styles/layout';
 import { DefaultScript, ExecutionMode, ExecutionOptions } from '../../constants';
 import { PanelOptions } from '../../types';
 import { CodeEditor } from '../CodeEditor';

@@ -1,4 +1,3 @@
-import { layout } from '../../../styles/layout';
 import React, { ChangeEvent, createRef, PureComponent, RefObject } from 'react';
 import { lastValueFrom, Observable } from 'rxjs';
 import { css } from '@emotion/css';
@@ -13,6 +12,7 @@ import {
 } from '@grafana/data';
 import { getDataSourceSrv } from '@grafana/runtime';
 import { Label, RadioButtonGroup, Switch } from '@grafana/ui';
+import { layout } from '../../../styles/layout';
 import { RedisQuery } from '../../../types';
 import { DefaultInterval, FieldName, MaxItemsPerSeries, ViewMode, ViewModeOptions } from '../../constants';
 import { PanelOptions, SeriesMap, ValuesForCalculation } from '../../types';

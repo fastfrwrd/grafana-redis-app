@@ -1,4 +1,3 @@
-import { layout } from '../../../styles/layout';
 import React, { ChangeEvent, createRef, PureComponent, RefObject } from 'react';
 import { lastValueFrom, Observable } from 'rxjs';
 import {
@@ -13,6 +12,7 @@ import {
 } from '@grafana/data';
 import { config, getDataSourceSrv } from '@grafana/runtime';
 import { Button, InlineField, Input, Table, TableSortByFieldState } from '@grafana/ui';
+import { layout } from '../../../styles/layout';
 import {
   DefaultCount,
   DefaultInterval,

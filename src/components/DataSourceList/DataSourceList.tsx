@@ -1,4 +1,3 @@
-import { layout } from '../../styles/layout';
 import React, { FC, useCallback } from 'react';
 import { getBackendSrv, locationService } from '@grafana/runtime';
 import { Alert, Button, Container, LinkButton } from '@grafana/ui';
@@ -15,6 +14,7 @@ import {
   RedisJSON,
   RedisTimeSeries,
 } from '../../icons';
+import { layout } from '../../styles/layout';
 import { RedisDataSourceInstanceSettings } from '../../types';
 
 /**
