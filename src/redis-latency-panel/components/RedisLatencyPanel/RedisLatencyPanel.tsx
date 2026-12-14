@@ -1,6 +1,6 @@
 import React, { ChangeEvent, createRef, PureComponent, RefObject } from 'react';
 import { lastValueFrom, Observable } from 'rxjs';
-import { css, cx } from '@emotion/css';
+import { cx } from '@emotion/css';
 import {
   DataFrame,
   DataQueryRequest,
@@ -18,10 +18,6 @@ import { DefaultInterval, FieldName, MaxItemsPerSeries, ViewMode, ViewModeOption
 import { PanelOptions, SeriesMap, ValuesForCalculation } from '../../types';
 import { RedisLatencyGraph } from '../RedisLatencyGraph';
 import { RedisLatencyTable } from '../RedisLatencyTable';
-
-const hideZeroLabel = css`
-  margin: 0 0 0 4px;
-`;
 
 /**
  * Properties
@@ -432,7 +428,7 @@ export class RedisLatencyPanel extends PureComponent<Props, State> {
                     <Switch value={options.hideZero} onChange={this.onChangeHideZero} />
                   </div>
                   <div className={layout.item}>
-                    <Label className={hideZeroLabel}>Hide commands which have only zero values</Label>
+                    <Label>Hide commands which have only zero values</Label>
                   </div>
                 </div>
               </div>
