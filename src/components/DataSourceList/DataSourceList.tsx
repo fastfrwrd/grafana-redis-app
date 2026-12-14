@@ -1,4 +1,5 @@
 import React, { FC, useCallback } from 'react';
+import { cx } from '@emotion/css';
 import { getBackendSrv, locationService } from '@grafana/runtime';
 import { Alert, Button, Container, LinkButton } from '@grafana/ui';
 import { DataSourceName, DataSourceType, RedisCommand } from '../../constants';
@@ -107,7 +108,7 @@ export const DataSourceList: FC<Props> = ({ dataSources }) => {
             return (
               <li className="card-item-wrapper" key={index} aria-label="check-card">
                 <a className="card-item" href={`d/RpSjVqWMz/redis-overview?var-redis=${redis.name}`}>
-                  <div className={`${layout.row} ${layout.between}`}>
+                  <div className={cx(layout.row, layout.between)}>
                     <div className={layout.item}>
                       <div className={layout.row}>
                         <div className={layout.item}>
@@ -129,7 +130,7 @@ export const DataSourceList: FC<Props> = ({ dataSources }) => {
                     </div>
 
                     <div className={layout.item}>
-                      <div className={`${layout.row} ${layout.end}`}>
+                      <div className={cx(layout.row, layout.end)}>
                         {!redis.commands?.length && (
                           <div className={layout.item}>
                             <div className="card-item-header">
@@ -204,7 +205,7 @@ export const DataSourceList: FC<Props> = ({ dataSources }) => {
                     </div>
 
                     <div className={layout.item}>
-                      <div className={`${layout.row} ${layout.end}`}>
+                      <div className={cx(layout.row, layout.end)}>
                         {redis.commands?.length && (
                           <div className={layout.item}>
                             <Container>

@@ -1,6 +1,6 @@
 import React, { ChangeEvent, createRef, PureComponent, RefObject } from 'react';
 import { lastValueFrom, Observable } from 'rxjs';
-import { css } from '@emotion/css';
+import { css, cx } from '@emotion/css';
 import {
   DataFrame,
   DataQueryRequest,
@@ -423,7 +423,7 @@ export class RedisLatencyPanel extends PureComponent<Props, State> {
 
             {options.viewMode === ViewMode.Graph && (
               <div className={layout.item}>
-                <div className={`${layout.row} ${layout.compact}`}>
+                <div className={cx(layout.row, layout.compact)}>
                   <div className={layout.item}>
                     <Switch value={options.hideZero} onChange={this.onChangeHideZero} />
                   </div>
